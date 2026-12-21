@@ -1,0 +1,7 @@
+/*.html
+/.trae
+/.screenshots
+./bin
+/orebody-mvp/node_modules/.bin
+/orebody-mvp/node_modules
+publish/
